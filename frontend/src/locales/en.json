@@ -1,0 +1,537 @@
+{
+  "credits": "Developed by Nisha and Sai Vishal",
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "not_sure": "Not sure",
+    "not_specified": "Not specified",
+    "not_answered": "Not answered",
+    "loading": "Loading…",
+    "error": "Something went wrong while loading this. Please try again.",
+    "retry": "Try again",
+    "close": "Close",
+    "back": "Back",
+    "breadcrumb": "Breadcrumb",
+    "central": "Central (all India)",
+    "opens_new_tab": " (opens in a new tab)"
+  },
+  "nav": {
+    "main": "Main",
+    "skip": "Skip to content",
+    "check": "Check eligibility",
+    "results": "My results",
+    "browse": "Browse schemes",
+    "household": "Household",
+    "about": "About",
+    "about_disclaimers": "About, data and disclaimers",
+    "checklist": "Checklist",
+    "tracked_count_one": "{{count}} scheme in your checklist",
+    "tracked_count_other": "{{count}} schemes in your checklist",
+    "language": "Language",
+    "theme_dark": "Switch to dark theme",
+    "theme_light": "Switch to light theme",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
+  },
+  "status": {
+    "eligible": "Eligible",
+    "eligible_short": "Eligible",
+    "likely": "Likely eligible — verification required",
+    "likely_short": "Likely eligible",
+    "possibly": "Possibly eligible",
+    "possibly_short": "Possibly eligible",
+    "not": "Not eligible",
+    "not_short": "Not eligible",
+    "na": "Not applicable",
+    "na_short": "Not applicable"
+  },
+  "tri": {
+    "pass": "Pass",
+    "fail": "Fail",
+    "unknown": "Unknown"
+  },
+  "verification": {
+    "verified": "Verified",
+    "unverified": "Unverified",
+    "verified_hint": "Rules for this scheme were checked by hand.",
+    "unverified_hint": "Rules were extracted automatically and have not been checked by hand.",
+    "title": "Verification"
+  },
+  "links": {
+    "apply": "Apply",
+    "official": "Official page",
+    "deadline_note": "Check the official page for dates"
+  },
+  "disclaimers": {
+    "footer": "SchemeSense is an independent academic project by Nisha and Sai Vishal. It is not affiliated with, endorsed by, or operated by the Government of India, MeitY, NeGD or the myScheme portal. It demonstrates how scheme discovery and eligibility explanation could be improved, and is designed to complement official portals, not replace them.",
+    "data": "Scheme information comes from a public dataset snapshot and may be outdated or incomplete. Eligibility rules were extracted automatically and are unverified unless marked Verified. Always confirm details on the official scheme page before applying.",
+    "data_short": "Scheme data is a public snapshot; rules were extracted automatically and are unverified unless marked Verified. Always confirm on the official page.",
+    "results": "Results are guidance, not a decision. Final eligibility is decided by the issuing authority. This is not legal advice.",
+    "chat": "Answers are generated from scheme text and cite their sources. If something isn't in the source, SchemeSense will say so.",
+    "what_if": "What-if results are informational only. They show how the scheme rules work and are not advice to change or misstate any fact about yourself.",
+    "benefit_estimate": "Amounts are estimates based on figures stated in the scheme text; actual amounts may differ.",
+    "household": "Each member is checked separately; schemes may have additional family-level rules not captured here.",
+    "privacy": "Your details stay in this browser session. SchemeSense does not ask for Aadhaar or upload any documents.",
+    "scholarship_combination": "SchemeSense does not decide whether scholarships can be held together. It shows the clauses found in the scheme text; confirm on the official page."
+  },
+  "landing": {
+    "kicker": "Explainable eligibility for Indian government schemes",
+    "title": "Know which schemes fit you — and exactly why.",
+    "lead": "Enter your details once. SchemeSense checks them against thousands of central and state schemes, shows every condition you pass or fail with the scheme's own wording, tells you what is missing, and turns your picks into one document checklist.",
+    "cta_check": "Check my eligibility",
+    "cta_household": "Check for my household",
+    "events_title": "Start from what is happening in your life",
+    "events_lead": "Pick a life event to pre-fill a few details. You will see and can change every pre-filled value before anything is checked.",
+    "how_title": "How it works",
+    "how": {
+      "understand": {
+        "title": "Tell us about you",
+        "body": "A short form. Skip anything you prefer not to share — it simply stays unknown."
+      },
+      "decide": {
+        "title": "Every scheme, one profile",
+        "body": "A rule engine checks each condition: Pass, Fail or Unknown. No scores, no guesses."
+      },
+      "explain": {
+        "title": "See the reason",
+        "body": "Each condition shows your value, the requirement and the sentence it came from."
+      },
+      "change": {
+        "title": "See what would change",
+        "body": "What-if shows which detail decides the outcome, and one smart question at a time fills gaps."
+      },
+      "prepare": {
+        "title": "Prepare to apply",
+        "body": "A merged document checklist across your chosen schemes, with application steps."
+      }
+    }
+  },
+  "events": {},
+  "life_event": {
+    "note": "These fields are suggestions from the life event you picked. Check and edit them before seeing results; nothing has been evaluated yet.",
+    "prefilled_title": "Pre-filled for you",
+    "prefilled_lead": "Change any value that does not describe you, or set it to “Not sure”.",
+    "nothing_changed": "Nothing new to pre-fill — your profile already has these values.",
+    "was": "Before: {{value}}",
+    "prompts_title": "A few related questions",
+    "prompts_lead": "Optional. Answering them makes more results definite.",
+    "filters_title": "Result filters",
+    "filters_lead": "Results will open filtered to these categories. You can change filters on the results page.",
+    "confirm": "Confirm and continue",
+    "merged_note": "Your other answers from this session are kept."
+  },
+  "applicant": {
+    "individual": "Myself (an individual)",
+    "business": "A business",
+    "organisation": "An organisation",
+    "institution": "An institution",
+    "group": "A group (e.g. self-help group)",
+    "government": "A government body",
+    "community": "A community"
+  },
+  "profile": {
+    "title": "Your profile",
+    "lead": "Answer what you can. Anything you leave blank stays “unknown” — it is never assumed to pass.",
+    "from_event": "Your life-event answers are filled in below. Review them before continuing.",
+    "clear": "Clear my details",
+    "core_title": "The essentials",
+    "answered_one": "{{count}} detail answered",
+    "answered_other": "{{count}} details answered",
+    "domicile_same": "My domicile is also {{state}}",
+    "state_required": "Choose your state to see results.",
+    "more_title": "More details (optional)",
+    "more_lead": "Applicant type, family, work, land and more. Each answer can settle more schemes.",
+    "applying_as": "Applying as",
+    "groups": {
+      "location": "Where you live",
+      "personal": "About you",
+      "income": "Income and benefits",
+      "education": "Education",
+      "work": "Work, land and registrations",
+      "family": "Family",
+      "other": "Other"
+    },
+    "see_results": "See my results",
+    "sensitive": "sensitive — stays in this session",
+    "none_of_these": "None of these",
+    "none": "None"
+  },
+  "followup": {
+    "title": "Most useful next question",
+    "resolves_one": "This resolves {{count}} scheme",
+    "resolves_other": "This resolves {{count}} schemes",
+    "save": "Save answer",
+    "skip": "Prefer not to say",
+    "done_one": "No more questions would settle your remaining {{count}} possible scheme. Check its breakdown for self-declarations.",
+    "done_other": "No more structured questions would settle your {{count}} remaining possible schemes. Their breakdowns may ask you to confirm statements.",
+    "needs_state": "Choose your state first; the next most useful question appears here."
+  },
+  "results": {
+    "title": "Your results",
+    "lead": "{{count}} schemes checked for {{state}} and central schemes, condition by condition.",
+    "need_state": "Your profile needs a state before results can be shown.",
+    "go_profile": "Go to my profile",
+    "edit_profile": "Edit profile",
+    "search": "Search within results",
+    "filters": "Filters",
+    "level": "Level",
+    "level_all": "All",
+    "level_state": "State / UT",
+    "category": "Category",
+    "benefit_type": "Benefit type",
+    "clear_filters": "Clear filters",
+    "show_non_individual": "Show schemes for businesses and organisations",
+    "groups_label": "Result groups",
+    "group": {
+      "likely_eligible": "Likely eligible — verification required",
+      "possibly_eligible": "Possibly eligible",
+      "not_eligible": "Not eligible"
+    },
+    "group_hint": {
+      "likely_eligible": "Every required condition we could check passes. Rules are unverified, so confirm on the official page.",
+      "possibly_eligible": "Nothing fails, but some conditions depend on details we do not have yet.",
+      "not_eligible": "At least one required condition fails. Each card names it."
+    },
+    "empty": "No schemes match.",
+    "show_more": "Show {{count}} more ({{remaining}} left)",
+    "not_applicable_one": "{{count}} scheme is for a different applicant type and is not shown.",
+    "not_applicable_other": "{{count}} schemes are for a different applicant type and are not shown.",
+    "go_checklist_one": "Open checklist ({{count}} scheme)",
+    "go_checklist_other": "Open checklist ({{count}} schemes)"
+  },
+  "card": {
+    "fails": "Fails: {{what}}",
+    "needs": "Needs: {{what}}",
+    "fail_item": "{{label}} must be {{requirement}} (you: {{value}})",
+    "need_item": "{{label}} ({{requirement}})",
+    "declaration": "a statement you confirm",
+    "more_one": "+{{count}} more",
+    "more_other": "+{{count}} more",
+    "all_pass_one": "{{count}} required condition passes",
+    "all_pass_other": "All {{count}} required conditions pass",
+    "no_rules": "No rules could be extracted; check the official page",
+    "breakdown": "Why?",
+    "add_checklist": "Add to checklist",
+    "in_checklist": "In checklist"
+  },
+  "breakdown": {
+    "summary_fail": "Fails on: {{list}}",
+    "summary_unknown": "Still unknown: {{list}}",
+    "summary_pass": "Every required condition that could be checked passes.",
+    "counts_note": "Counts include required conditions only. Eligibility is all-or-nothing: there is no percentage score.",
+    "no_rules": "No eligibility rules could be extracted for this scheme. Read the official page to check eligibility.",
+    "no_roots": "No rules apply to this applicant type.",
+    "not_decisive": "Shown, not decisive",
+    "show_group_text": "Show the scheme text for this group",
+    "hide_group_text": "Hide the scheme text",
+    "col_condition": "Condition",
+    "col_requirement": "Requirement",
+    "col_value": "Your value",
+    "col_result": "Result",
+    "col_details": "Source details",
+    "self_declaration": "Self-declaration",
+    "exclusion": "Exclusion",
+    "declare_label": "Does this statement apply to you?",
+    "not_provided": "Not provided",
+    "source": "Source",
+    "section_link": "Source section {{id}}",
+    "confidence": "Extraction confidence"
+  },
+  "whatif": {
+    "open": "What if…?",
+    "title": "What if…?",
+    "custom_title": "Try a different value",
+    "attribute": "Detail to change",
+    "fixed": "Fixed",
+    "fixed_hint": "A fixed fact about you. Shown only to explain how the rule works.",
+    "current": "Your current value: {{value}}",
+    "run": "Show what changes",
+    "suggestions_title": "Changes that affect your results",
+    "suggestions_lead": "Computed by re-running the rule engine for each value.",
+    "no_suggestions": "No single change moves a scheme out of “Not eligible”.",
+    "fixed_title": "Fixed attributes",
+    "fixed_lead": "These describe facts you cannot or should not change. They are shown only to explain the rules.",
+    "try": "Try",
+    "becomes": "becomes",
+    "summary": {
+      "no_longer_failing": "No longer failing",
+      "to_likely": "To likely eligible",
+      "to_possibly": "To possibly eligible",
+      "newly_failing": "Newly failing"
+    },
+    "reset": "Clear result",
+    "no_change": "No scheme changes status among the {{count}} checked.",
+    "more_changes": "And {{count}} more schemes."
+  },
+  "scheme": {
+    "tabs_label": "Scheme sections",
+    "tab": {
+      "overview": "Overview",
+      "eligibility": "Eligibility breakdown",
+      "benefits": "Benefits",
+      "apply": "How to apply",
+      "documents": "Documents",
+      "faqs": "FAQs",
+      "sources": "Sources"
+    },
+    "no_profile": "You have not entered a profile yet, so every condition shows as Unknown.",
+    "non_individual": "For businesses / organisations",
+    "beneficiaries": "Who it is for",
+    "tags": "Tags",
+    "not_in_source": "This information is not available in the source.",
+    "no_amount": "This scheme's text does not state a rupee amount.",
+    "outlay": "Scheme outlay, not a per-person amount",
+    "no_steps": "No application steps are listed in the source. Check the official page.",
+    "mode": {
+      "online": "Online",
+      "offline": "Offline",
+      "unspecified": "Application steps"
+    },
+    "entry": {
+      "note": "Note",
+      "contact": "Contact",
+      "tracking": "Tracking",
+      "step": "Step",
+      "description": "Description"
+    },
+    "no_documents": "No documents are listed in the source.",
+    "no_faqs": "No FAQs are listed in the source.",
+    "source_text": "Scheme text (official English)",
+    "source_text_lead": "Every explanation and answer cites one of these passages.",
+    "links": "Official links",
+    "no_links": "No links are listed.",
+    "links_note": "Links come from the dataset and were not checked; they may have moved.",
+    "official_domain": "official domain",
+    "source_group": {
+      "official": "Official pages",
+      "application": "Application",
+      "guidelines": "Guidelines",
+      "help": "Help and contact",
+      "other": "Other"
+    }
+  },
+  "checklist": {
+    "title": "Readiness checklist",
+    "lead": "Documents merged across the schemes you picked. Tick what you already have — nothing is uploaded or stored.",
+    "print": "Print / save as PDF",
+    "empty": "Your checklist is empty. Add schemes from your results or any scheme page.",
+    "go_results": "Go to my results",
+    "tracked_one": "{{count}} scheme in this checklist",
+    "tracked_other": "{{count}} schemes in this checklist",
+    "remove": "Remove {{name}}",
+    "progress": "{{done}} of {{total}} documents ready",
+    "progress_label": "{{done}} of {{total}} documents ticked",
+    "progress_mandatory": "{{done}} of {{total}} mandatory documents ready",
+    "level": {
+      "mandatory": "Mandatory",
+      "conditional": "Conditional",
+      "optional": "Optional"
+    },
+    "level_title": {
+      "mandatory": "Mandatory documents",
+      "conditional": "Needed in some cases",
+      "optional": "Optional documents"
+    },
+    "level_hint": {
+      "mandatory": "Required by at least one scheme you picked.",
+      "conditional": "Required only if a condition applies to you (shown under each item).",
+      "optional": "Helpful but not required."
+    },
+    "needed_by": "Needed by",
+    "when": "When: {{what}}",
+    "alternatives": "Any one of: {{list}}",
+    "steps_title": "Application steps",
+    "open_scheme": "Open scheme"
+  },
+  "unlocks": {
+    "title": "Getting this unlocks…",
+    "lead_one": "Documents ranked by how many of your {{count}} scheme need them.",
+    "lead_other": "Documents ranked by how many of your {{count}} schemes need them.",
+    "item_one": "Unlocks {{count}} of your schemes",
+    "item_other": "Unlocks {{count}} of your schemes",
+    "evidences": "Evidence for: {{list}}"
+  },
+  "graph": {
+    "title": "How your schemes, documents and conditions connect",
+    "lead": "Hover or tap a document to highlight the schemes that need it and the conditions it proves. Select a scheme to open its documents.",
+    "legend": "Legend",
+    "scheme": "Scheme",
+    "document": "Document",
+    "attribute": "Condition it proves",
+    "optional_edge": "Not mandatory",
+    "truncated": "Showing {{shown}} of {{total}} items to keep the graph readable."
+  },
+  "scholarships": {
+    "title": "Scholarship combination check",
+    "lead": "You are tracking {{count}} scholarships. Some scholarships restrict holding another one.",
+    "no_clauses": "No clause about holding another scholarship was found in the text of these scholarships. Confirm on each official page.",
+    "warning": "{{scheme}} says recipients must not receive another scholarship or similar benefit; you are also pursuing {{others}}.",
+    "check_official": "Check the official page",
+    "estimates_title": "Benefit amounts",
+    "estimate": "Estimate",
+    "not_stated": "No amount is stated in the scheme text."
+  },
+  "household": {
+    "title": "Household",
+    "lead": "Enter shared details once; each member inherits them unless you override them for that member.",
+    "shared_title": "Shared household details",
+    "shared_lead": "Used for every member.",
+    "members_title": "Members",
+    "members_lead": "{{count}} of {{max}} members.",
+    "add_member": "Add member",
+    "member_n": "Member {{n}}",
+    "member_label": "Name or label",
+    "relation": "Relation",
+    "remove_member": "Remove {{name}}",
+    "overrides_one": "Override household details ({{count}} set)",
+    "overrides_other": "Override household details ({{count}} set)",
+    "overrides_hint": "Only fill these if this member differs from the household (e.g. a different social category).",
+    "state_required": "Choose the household's state to see results.",
+    "see_results": "See household results",
+    "edit": "Edit household",
+    "results_title": "Household results",
+    "results_lead": "{{count}} members checked separately with the same rules.",
+    "tabs_label": "Household views",
+    "combined": "All members",
+    "matrix_title": "Schemes × members",
+    "matrix_lead": "Schemes at least one member is likely or possibly eligible for. Tick a cell to add it to the household checklist.",
+    "scheme": "Scheme",
+    "select": "Add",
+    "cell_none": "Not likely or possibly eligible",
+    "no_combined": "No member is likely or possibly eligible for any scheme yet. Answer the follow-up question to settle more.",
+    "whole_household": "Whole household",
+    "overridden": "Household details overridden for this member: {{list}}",
+    "add_for": "Add for {{name}}",
+    "added_for": "Added for {{name}}",
+    "checklist_cta": "Household checklist ({{count}})",
+    "checklist_title": "Household checklist",
+    "checklist_lead": "Documents merged across every member's chosen schemes, with who needs each one.",
+    "checklist_empty": "No schemes selected yet. Tick cells in the household matrix or add schemes from a member's results.",
+    "back_results": "Back to household results"
+  },
+  "relations": {
+    "self": "Self",
+    "spouse": "Spouse",
+    "child": "Child",
+    "parent": "Parent",
+    "grandparent": "Grandparent",
+    "grandchild": "Grandchild",
+    "sibling": "Sibling",
+    "parent_in_law": "Parent-in-law",
+    "child_in_law": "Son / daughter-in-law",
+    "other_relative": "Other relative"
+  },
+  "chat": {
+    "open": "Ask about schemes",
+    "title": "Ask SchemeSense",
+    "placeholder": "Ask about a scheme, amounts, documents…",
+    "send": "Send",
+    "empty": "Ask a question. Answers quote scheme text and link each source.",
+    "suggest": {
+      "1": "Which scholarships might I be eligible for?",
+      "2": "What documents do I need for my checklist schemes?",
+      "3": "How much does this scheme pay?"
+    },
+    "sources": "Sources",
+    "cite_label": "Source {{n}}: {{name}}",
+    "not_in_source": "Not in the source",
+    "thinking": "Finding the answer",
+    "error": "Something went wrong while answering. Please try again.",
+    "clear": "Clear conversation"
+  },
+  "browse": {
+    "title": "Browse schemes",
+    "lead": "Search all schemes without a profile. Searching in Hindi or Tamil also finds English scheme text.",
+    "search": "Search",
+    "search_placeholder": "e.g. scholarship for girls, farm equipment subsidy",
+    "state": "State",
+    "all_states": "All states and central",
+    "all_categories": "All categories",
+    "mode_hybrid": "Keyword and meaning-based search",
+    "mode_keyword": "Keyword search (meaning-based search is not available right now)",
+    "total_one": "{{count}} scheme",
+    "total_other": "{{count}} schemes",
+    "pagination": "Pages",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{page}} of {{pages}}",
+    "state_from_query": "Showing {{state}} and Central schemes, because your search names {{state}}.",
+    "search_all_states": "Search all states"
+  },
+  "benefit_types": {
+    "cash_assistance": "Cash assistance",
+    "scholarship_or_stipend": "Scholarship or stipend",
+    "loan": "Loan",
+    "subsidy": "Subsidy",
+    "interest_support": "Interest support",
+    "reimbursement": "Reimbursement",
+    "pension": "Pension",
+    "insurance": "Insurance",
+    "incentive_or_award": "Incentive or award",
+    "in_kind_or_service": "In kind or service",
+    "other": "Other"
+  },
+  "units": {
+    "years": "years",
+    "unit": "Unit",
+    "hectare": "hectares",
+    "acre": "acres",
+    "stored_as_hectare": "Saved as {{value}} hectares",
+    "hectare_short": "ha"
+  },
+  "about": {
+    "title": "About SchemeSense",
+    "lead": "Explainable eligibility and application readiness for Indian government schemes.",
+    "purpose": {
+      "title": "What it is for",
+      "body": "SchemeSense helps people understand which government schemes and scholarships they may receive, why they do or do not qualify, what would change the outcome, and what to prepare before applying. It is designed to complement official portals such as myScheme, not to replace them."
+    },
+    "decisions": {
+      "title": "How decisions are made",
+      "body": "A deterministic rule engine checks every condition of every scheme against your profile and returns Pass, Fail or Unknown. A missing detail is always Unknown, never Pass. Groups of conditions combine with AND and OR logic exactly as written in the scheme. Language models are never used to decide eligibility: when configured, they only help understand questions, phrase answers from cited scheme text, and translate. Every number shown comes from the database."
+    },
+    "data": {
+      "title": "Data source and limitations",
+      "body": "Scheme information comes from a public dataset snapshot of 3,534 central and state schemes. Rules were extracted automatically; spot checks suggest roughly 80–86% precision. The data has no application deadlines and some schemes state no rupee amount, so SchemeSense never estimates them. Links were not checked and may have moved."
+    },
+    "verification": {
+      "title": "Verification levels",
+      "body": "“Verified” means a scheme's rules were checked by hand. Every scheme is currently Unverified, so results show “Likely eligible — verification required” rather than “Eligible”. Each condition also shows its extraction confidence."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "Your details stay in this browser session and are sent only to compute results. The server keeps no profile, logs no sensitive values and needs no account. SchemeSense never asks for Aadhaar or any document upload; the checklist only has tick boxes."
+    },
+    "disclaimers_title": "Disclaimers",
+    "credits_title": "Credits",
+    "credits_body": "Academic capstone project, B.Tech in Artificial Intelligence and Data Science."
+  },
+  "notfound": {
+    "title": "Page not found",
+    "body": "This page does not exist.",
+    "home": "Go to the home page"
+  },
+  "section_type": {
+    "description": "Description",
+    "eligibility": "Eligibility",
+    "benefits": "Benefits",
+    "documents": "Documents",
+    "application_process": "Application process",
+    "faq": "FAQ"
+  },
+  "translate": {
+    "official_english": "Official text (English)",
+    "machine": "Machine translation",
+    "show": "Show translation",
+    "show_all": "Translate all sections",
+    "loading": "Translating…",
+    "error": "The translation could not be loaded. The English text above is the official version.",
+    "unreviewed": "Machine translation, not yet reviewed by a person. Figures were checked against the English, which remains the official version.",
+    "reviewed": "Machine translation reviewed by a person. The English text remains the official version.",
+    "rejected": "The machine translation changed or dropped a figure, so it was rejected. Read the official English text.",
+    "unavailable": "Translation is not available right now. Read the official English text.",
+    "lead": "Scheme text is published in English. You can show a machine translation beside each section; the English stays the official version.",
+    "overview_note": "The scheme text below is the official English.",
+    "overview_link": "Show it with a translation"
+  }
+}

@@ -1,0 +1,93 @@
+name: schemesense
+
+x-backend-env: &backend-env
+  DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://schemesense:schemesense@db:5432/schemesense}
+  DATABASE_URL_READONLY: ${DATABASE_URL_READONLY:-}
+  DATA_DIR: /data
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+  EMBEDDING_DIM: ${EMBEDDING_DIM:-768}
+  HF_HOME: /hf_cache
+  LLM_PROVIDER: ${LLM_PROVIDER:-none}
+  LLM_MODEL: ${LLM_MODEL:-}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+  LLM_BASE_URL: ${LLM_BASE_URL:-}
+  LLM_TIMEOUT_S: ${LLM_TIMEOUT_S:-30}
+  TRANSLATOR: ${TRANSLATOR:-auto}
+  UI_LOCALES_DIR: /ui_locales
+  BHASHINI_USER_ID: ${BHASHINI_USER_ID:-}
+  BHASHINI_API_KEY: ${BHASHINI_API_KEY:-}
+  BHASHINI_PIPELINE_ID: ${BHASHINI_PIPELINE_ID:-}
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    # SSD planner cost: with the default random_page_cost=4, broad keyword queries seq-scanned all
+    # 62,785 sections (~120 ms); at 1.1 they use the GIN index (~60-75 ms), same results
+    # (EXPLAIN ANALYZE, Phase 12).
+    command: ["postgres", "-c", "random_page_cost=1.1"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-schemesense}
+      POSTGRES_USER: ${POSTGRES_USER:-schemesense}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-schemesense}
+    ports:
+      - "${DB_HOST_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+      - ./SchemeSense_app_data:/data:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build: ./backend
+    environment: *backend-env
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload --reload-dir /app/app"
+    ports:
+      - "${BACKEND_HOST_PORT:-8000}:8000"
+    volumes:
+      - ./backend:/app
+      - ./SchemeSense_app_data:/data:ro
+      - ./frontend/src/locales:/ui_locales:ro   # read-only: locale checks and translation validation sheets
+      - hf_cache:/hf_cache
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    environment:
+      # The UI calls relative /api URLs; Vite proxies them to the backend service.
+      API_PROXY_TARGET: ${API_PROXY_TARGET:-http://backend:8000}
+    command: sh -c "npm install --no-audit --no-fund && npm run dev -- --host 0.0.0.0 --port 5173"
+    ports:
+      - "${FRONTEND_HOST_PORT:-5173}:5173"
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+    depends_on:
+      - backend
+
+  # One-shot loader:  docker compose --profile seed run --rm seed [--reset]
+  seed:
+    build: ./backend
+    profiles: ["seed"]
+    environment: *backend-env
+    entrypoint: ["sh", "-c", "alembic upgrade head && python -m app.seed \"$$@\"", "--"]
+    volumes:
+      - ./backend:/app
+      - ./SchemeSense_app_data:/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  hf_cache:
+  frontend_node_modules:

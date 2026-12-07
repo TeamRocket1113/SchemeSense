@@ -1,0 +1,75 @@
+scheme_id,checklist_key,label,official_document_name,labeller,notes
+670e3fe4eb7b25fc85ce15c6,identity_proof,Identity proof (Aadhaar or other),Proof of identity (Aadhar card or any other document as directed by the authority),DRAFT-unverified,Aadhaar OR any other ID accepted
+670e3fe4eb7b25fc85ce15c6,caste_certificate,Caste certificate (MBC/DNC),Caste certificate (MBC/DNC category),DRAFT-unverified,
+670e3fe4eb7b25fc85ce15c6,admission_or_bonafide_certificate,Proof of school admission,Proof of school admission (enrollment in a government or government-aided school),DRAFT-unverified,
+670e3fe4eb7b25fc85ce15c6,specific:widow_or_destitute_certificate,Widow / destitute certificate,Widow or destitute certificate (if applicable),DRAFT-unverified,conditional: only if mother is widow/destitute
+670e3fe4eb7b25fc85ce15c6,address_proof,Address proof (rural area),Address proof (rural area),DRAFT-unverified,
+670e3fe4eb7b25fc85ce15c6,income_certificate,"Income proof (below ₹1,00,000)","Proof of Income (parental annual income should be less than ₹1,00,000/-)",DRAFT-unverified,
+6295cbb572acc0e5ffb2cfde,aadhaar_card,Aadhaar number,Aadhaar Number,DRAFT-unverified,
+6295cbb572acc0e5ffb2cfde,passport_size_photograph,Signed passport-size photo,A passport size photograph with signature of the student,DRAFT-unverified,
+6295cbb572acc0e5ffb2cfde,specific:a_certificate_of_scheduled_tribe_duly_signed_by_an_authorized_revenue_,"ST certificate (original, Tehsildar or above)",A certificate (in original) of Scheduled Tribe duly signed by an authorized Revenue Officer not below the rank of Tehsildar,DRAFT-unverified,
+6295cbb572acc0e5ffb2cfde,income_certificate,Income declaration / employer income certificate,An income declaration by the self-employed parents/guardians ... by way of an affidavit on non-judicial stamp paper,DRAFT-unverified,self-employed: affidavit; employed: employer certificate + affidavit for other income
+6295cbb572acc0e5ffb2cfde,application_form,Previous year scholarship receipt,A receipt in acknowledgement of the scholarship in the previous year ... countersigned by the Head of the Institution,DRAFT-unverified,conditional: renewal applicants only
+65530ade5838968fc38bd692,educational_marksheet_or_certificate,Mark sheets from Class IX onwards,Attested copies of mark sheets and certificates from class IX onwards,DRAFT-unverified,
+65530ade5838968fc38bd692,admission_or_bonafide_certificate,PG admission letter,Attested copy of the provisional or final admission letter to the PG course,DRAFT-unverified,
+65530ade5838968fc38bd692,identity_proof,Identity proof,"Proof of identity (Aadhaar card, Voter ID card, Passport, PAN Card, Driving License)",DRAFT-unverified,any one of the listed IDs
+65530ade5838968fc38bd692,bank_account_details,Bank details,Bank details,DRAFT-unverified,
+65530ade5838968fc38bd692,passport_size_photograph,Two passport-size photos,Two recent passport size photographs,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,aadhaar_card,Aadhaar card,Copy of Aadhaar Card,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,passport_size_photograph,Passport-size photo,Passport-size Photograph,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,birth_or_age_proof,Proof of age,Proof of age,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,educational_marksheet_or_certificate,Mark sheets and degrees,Mark Sheets/Grade Cards & Degrees,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,specific:gate_gpat_score_card,GATE/GPAT score card,Copy of GATE/GPAT score card,DRAFT-unverified,
+652bf86d4c46bfe12b1f86c2,caste_certificate,Caste certificate,"Caste certificate, if applicable",DRAFT-unverified,conditional: reserved category
+652bf86d4c46bfe12b1f86c2,disability_certificate,Disability certificate,"Disability certificate, if applicable",DRAFT-unverified,conditional: PwD
+652bf86d4c46bfe12b1f86c2,income_certificate,Income certificate,"Income Certificate, if applicable",DRAFT-unverified,conditional
+652bf86d4c46bfe12b1f86c2,bank_account_details,Bank account details,Bank account details,DRAFT-unverified,
+629052870039428bff394905,educational_marksheet_or_certificate,Class 10 certificate,Copy of SSC/10th certificate,DRAFT-unverified,
+629052870039428bff394905,specific:class_12_certificate,Class 12 certificate,Copy of HSC/12th certificate (In case of Degree level),DRAFT-unverified,conditional: regular first-year degree
+629052870039428bff394905,specific:diploma_certificate,Diploma certificate,Copy of Diploma certificate (In case of Lateral Entry for Degree level),DRAFT-unverified,conditional: lateral entry
+629052870039428bff394905,bank_account_details,Bank passbook,Bank Passbook,DRAFT-unverified,
+629052870039428bff394905,specific:category_certificate,Category certificate,Category Certificate,DRAFT-unverified,
+629052870039428bff394905,specific:aaddhar_card,Aadhaar card,Aaddhar Card,DRAFT-unverified,source typo 'Aaddhar'
+629052870039428bff394905,specific:study_certificate,Study certificate (Appendix-I),Study Certificate (Appendix-I),DRAFT-unverified,
+629052870039428bff394905,income_certificate,Family income certificate (Appendix-II),Annual Family Income Certificate (Appendix-II),DRAFT-unverified,
+629052870039428bff394905,affidavit_or_self_declaration,Parent's declaration (Appendix-III),Parent’s Declaration (Appendix-III),DRAFT-unverified,
+629052870039428bff394905,specific:bank_mandate_form,Bank mandate form (Appendix-IV),Bank Mandate Form (Appendix-IV),DRAFT-unverified,
+628c9f092fdfa1c42123aed8,income_certificate,Income certificate,Income Certificate,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,domicile_certificate,Domicile certificate,Domicile Certificate,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,educational_marksheet_or_certificate,Last qualifying exam mark sheet,Self-attested Degree/Mark Sheet of the last qualifying exam,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,specific:fee_receipt,Current year fee receipt,Fee Receipt of ‘Current Course Year’,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,bank_account_details,Bank details (self or parent),Bank Details of the applicant or of the Parent/Guardian,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,aadhaar_card,Aadhaar number,Aadhaar Number,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,admission_or_bonafide_certificate,Bonafide student certificate,Bonafide Student Certificate from the school/institute,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,passport_size_photograph,Recent colour photo,Recent colour photograph of the candidate,DRAFT-unverified,
+628c9f092fdfa1c42123aed8,disability_certificate,Disability certificate,Certificate of Disability (issued by a competent authority),DRAFT-unverified,
+628c9f092fdfa1c42123aed8,affidavit_or_self_declaration,Declaration certificate from HoD,Declaration Certificate (issued by HoD or competent authority of the university or institute),DRAFT-unverified,
+66f688f07e9b228ef8ba4845,identity_proof,Identity proof (Aadhaar or other),Proof of identity (Aadhar card or any other document as directed by the authority),DRAFT-unverified,
+66f688f07e9b228ef8ba4845,caste_certificate,Caste certificate (SC/ST),Caste certificate (SC/ST),DRAFT-unverified,
+66f688f07e9b228ef8ba4845,income_certificate,"Income certificate (below ₹1,00,000)","Income certificate (Annual income less than ₹1,00,000/-)",DRAFT-unverified,
+66f688f07e9b228ef8ba4845,educational_marksheet_or_certificate,Class X mark sheet,Marksheet of Class X,DRAFT-unverified,
+66f688f07e9b228ef8ba4845,admission_or_bonafide_certificate,Admission registration slip,Admission registration slip,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,passport_size_photograph,Recent photograph,Copy of recent photograph,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,birth_or_age_proof,Birth certificate,Birth Certificate,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,caste_certificate,Community certificate,Community Certificate,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,domicile_certificate,Nativity certificate,Nativity Certificate,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,income_certificate,Income certificate (after 01.04.2023),Income Certificate obtained after 01.04.2023 from Revenue Authorities,DRAFT-unverified,date constraint on certificate
+670e464aeb7b25fc85ce1f4f,aadhaar_card,Aadhaar copy,Copy of Aadhaar,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,specific:entrance_exam_marks,Entrance exam marks,Marks obtained copy in Entrance exam to get admission to college,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,specific:admission_order,Admission order,Admission order copy,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,admission_or_bonafide_certificate,Bonafide certificate,Bonafide certificate from the Institution,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,identity_proof,Institution ID card,Copy of Identity card from the Institution,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,specific:academic_certificate,Academic certificate,Academic Certificate,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,bank_account_details,Bank passbook first page,First page of Bank Passbook clearly showing the Account Number and IFSC Code,DRAFT-unverified,
+670e464aeb7b25fc85ce1f4f,specific:fees_paid_receipt_copies_for_the_year_2023_24,Fee receipts (2023-24),Fees Paid receipt copies for the year 2023-24 (All the semesters for the year 2023-24),DRAFT-unverified,year in source is dated; check current notification
+6628b82c9357b85fccfe17f5,specific:certificate_student_not_availed_of_similar_assistance,Headmaster certificate: no similar assistance,Certificate student not availed of similar assistance (issued by the headmaster ...),DRAFT-unverified,
+64e6fd03d9731a73665f5544,passport_size_photograph,Passport-size photo,Recent passport-size photograph,DRAFT-unverified,
+64e6fd03d9731a73665f5544,specific:matric_certificate,Matric certificate,Matric Certificate,DRAFT-unverified,
+64e6fd03d9731a73665f5544,educational_marksheet_or_certificate,Educational certificates,Educational Certificates,DRAFT-unverified,
+64e6fd03d9731a73665f5544,admission_or_bonafide_certificate,Admission proof,Admission Proof,DRAFT-unverified,
+64e6fd03d9731a73665f5544,identity_proof,Identity proof,Identity proof,DRAFT-unverified,
+64e6fd03d9731a73665f5544,caste_certificate,Caste certificate (SC/ST/OBC),Caste Certificate for SC/ST/OBC,DRAFT-unverified,conditional: SC/ST/OBC only
+64e6fd03d9731a73665f5544,disability_certificate,Disability (PwD) certificate,PWD Certificate,DRAFT-unverified,
+6654238102cfbde3164faa71,specific:widow_certificate,Widow certificate,Widow certificate,DRAFT-unverified,
+6654238102cfbde3164faa71,specific:necessary_certificate_from_the_government_children_s_home_service_home,Certificate from Govt Children's Home / Service Home,Necessary Certificate from the Government Children's Home / Service Home,DRAFT-unverified,likely conditional: child in a Home
+6654238102cfbde3164faa71,specific:recommendation_certificate,Headmaster recommendation certificate,Recommendation Certificate (issued by the headmaster/headmistress of the school with details of class),DRAFT-unverified,

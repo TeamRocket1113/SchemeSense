@@ -1,0 +1,12 @@
+{
+  "decision_accuracy": {"B1": null, "B2": null, "B3": null, "ours": null},
+  "unsupported_claims": {"B2": null, "B3": null, "ours": null},
+  "followup": {"smart_unresolved_per_question": null, "fixed_unresolved_per_question": null},
+  "latency_ms": {
+    "evaluate_profile": {"p50": null, "p95": null},
+    "explain_scheme": {"p50": null, "p95": null},
+    "what_if": {"p50": null, "p95": null},
+    "hybrid_search": {"p50": null, "p95": null},
+    "chat_first_token": {"p50": null, "p95": null}
+  }
+}

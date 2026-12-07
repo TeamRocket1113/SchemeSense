@@ -1,0 +1,1235 @@
+{
+  "computed": "2026-12-01T07:16:59",
+  "run": "20261120_061230",
+  "environment_at_metrics": {
+    "python": "3.11.18",
+    "platform": "Linux x86_64",
+    "packages": {
+      "fastapi": "0.115.6",
+      "sqlalchemy": "2.0.36",
+      "pydantic": "2.10.3",
+      "orjson": "3.10.12",
+      "torch": "2.5.1+cpu",
+      "sentence-transformers": "3.3.1",
+      "transformers": "4.46.3",
+      "networkx": "3.4.2",
+      "httpx": "0.28.1"
+    },
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "embedding_dim": 768,
+    "llm_provider_setting": "gemini",
+    "llm_model_setting": "gemini-3.1-flash-lite",
+    "seed": 20261119
+  },
+  "gold_status": {
+    "reviewers": {
+      "DRAFT-unverified": 88
+    },
+    "not_used_by_schemesense": {
+      "year_of_study": 11,
+      "study_mode": 9,
+      "district": 7,
+      "first_pg_degree": 4,
+      "institution_recognized": 4,
+      "course": 3,
+      "lateral_entry": 3,
+      "school_type": 3,
+      "highest_marks_class_10_in_school": 3,
+      "institution_type": 3,
+      "gate_or_gpat_qualified": 2,
+      "notified_institution": 2,
+      "third_sibling_availing": 2,
+      "has_disability_certificate": 2,
+      "mother_is_widow": 2
+    }
+  },
+  "extraction": {
+    "value": null,
+    "reason": "no scheme has every condition labelled in gold_is_correct_yes_no (0 started, 72 pre-filled)",
+    "invalid_labels": []
+  },
+  "decision_accuracy": {
+    "ours": {
+      "value": 0.7619,
+      "accuracy": 0.7619,
+      "correct": 32,
+      "n": 42,
+      "errors": 0,
+      "unparsed": 0,
+      "by_state": {
+        "Kerala": {
+          "accuracy": 1.0,
+          "correct": 1,
+          "n": 1
+        },
+        "Tamil Nadu": {
+          "accuracy": 0.7561,
+          "correct": 31,
+          "n": 41
+        }
+      },
+      "by_profile_type": {
+        "all_pass": {
+          "accuracy": 0.4167,
+          "correct": 5,
+          "n": 12
+        },
+        "missing_info": {
+          "accuracy": 0.8,
+          "correct": 4,
+          "n": 5
+        },
+        "one_fail": {
+          "accuracy": 0.92,
+          "correct": 23,
+          "n": 25
+        }
+      },
+      "by_language": {
+        "en": {
+          "accuracy": 0.7619,
+          "correct": 32,
+          "n": 42
+        }
+      },
+      "confusion_expected_to_predicted": {
+        "CANNOT_TELL": {
+          "CANNOT_TELL": 5,
+          "NOT_ELIGIBLE": 1
+        },
+        "ELIGIBLE": {
+          "CANNOT_TELL": 4,
+          "ELIGIBLE": 4,
+          "NOT_ELIGIBLE": 3
+        },
+        "NOT_ELIGIBLE": {
+          "NOT_ELIGIBLE": 23,
+          "CANNOT_TELL": 2
+        }
+      }
+    },
+    "B1": {
+      "value": 0.2857,
+      "accuracy": 0.2857,
+      "correct": 12,
+      "n": 42,
+      "errors": 0,
+      "unparsed": 0,
+      "by_state": {
+        "Kerala": {
+          "accuracy": 1.0,
+          "correct": 1,
+          "n": 1
+        },
+        "Tamil Nadu": {
+          "accuracy": 0.2683,
+          "correct": 11,
+          "n": 41
+        }
+      },
+      "by_profile_type": {
+        "all_pass": {
+          "accuracy": 0.9167,
+          "correct": 11,
+          "n": 12
+        },
+        "missing_info": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 5
+        },
+        "one_fail": {
+          "accuracy": 0.04,
+          "correct": 1,
+          "n": 25
+        }
+      },
+      "by_language": {
+        "en": {
+          "accuracy": 0.2857,
+          "correct": 12,
+          "n": 42
+        }
+      },
+      "confusion_expected_to_predicted": {
+        "CANNOT_TELL": {
+          "ELIGIBLE": 6
+        },
+        "ELIGIBLE": {
+          "ELIGIBLE": 11
+        },
+        "NOT_ELIGIBLE": {
+          "ELIGIBLE": 24,
+          "NOT_ELIGIBLE": 1
+        }
+      }
+    },
+    "B2": {
+      "value": null,
+      "reason": "every call failed (42 errors)"
+    },
+    "B3": {
+      "value": 0.7619,
+      "accuracy": 0.7619,
+      "correct": 32,
+      "n": 42,
+      "errors": 0,
+      "unparsed": 0,
+      "by_state": {
+        "Kerala": {
+          "accuracy": 1.0,
+          "correct": 1,
+          "n": 1
+        },
+        "Tamil Nadu": {
+          "accuracy": 0.7561,
+          "correct": 31,
+          "n": 41
+        }
+      },
+      "by_profile_type": {
+        "all_pass": {
+          "accuracy": 0.4167,
+          "correct": 5,
+          "n": 12
+        },
+        "missing_info": {
+          "accuracy": 0.8,
+          "correct": 4,
+          "n": 5
+        },
+        "one_fail": {
+          "accuracy": 0.92,
+          "correct": 23,
+          "n": 25
+        }
+      },
+      "by_language": {
+        "en": {
+          "accuracy": 0.7619,
+          "correct": 32,
+          "n": 42
+        }
+      },
+      "confusion_expected_to_predicted": {
+        "CANNOT_TELL": {
+          "CANNOT_TELL": 5,
+          "NOT_ELIGIBLE": 1
+        },
+        "ELIGIBLE": {
+          "CANNOT_TELL": 4,
+          "ELIGIBLE": 4,
+          "NOT_ELIGIBLE": 3
+        },
+        "NOT_ELIGIBLE": {
+          "NOT_ELIGIBLE": 23,
+          "CANNOT_TELL": 2
+        }
+      }
+    }
+  },
+  "explanation_faithfulness": {
+    "value": 0.5357,
+    "faithful": 15,
+    "n": 28,
+    "compared_at": {
+      "attribute": 23,
+      "condition_id": 5
+    },
+    "mismatches": [
+      {
+        "profile_id": "P02",
+        "scheme_id": "670e3fe4eb7b25fc85ce15c6",
+        "level": "attribute",
+        "gold": [
+          "gender"
+        ],
+        "named": [
+          "gender",
+          "institution_type"
+        ]
+      },
+      {
+        "profile_id": "P04",
+        "scheme_id": "670e3fe4eb7b25fc85ce15c6",
+        "level": "attribute",
+        "gold": [
+          "district",
+          "rural_or_urban"
+        ],
+        "named": [
+          "institution_type",
+          "rural_or_urban"
+        ]
+      },
+      {
+        "profile_id": "P05",
+        "scheme_id": "670e3fe4eb7b25fc85ce15c6",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income"
+        ],
+        "named": [
+          "annual_income"
+        ]
+      },
+      {
+        "profile_id": "P07",
+        "scheme_id": "670e3fe4eb7b25fc85ce15c6",
+        "level": "attribute",
+        "gold": [
+          "social_category"
+        ],
+        "named": [
+          "institution_type",
+          "social_category"
+        ]
+      },
+      {
+        "profile_id": "P10",
+        "scheme_id": "6295cbb572acc0e5ffb2cfde",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income"
+        ],
+        "named": [
+          "annual_family_income",
+          "other_special_conditions"
+        ]
+      },
+      {
+        "profile_id": "P12",
+        "scheme_id": "6295cbb572acc0e5ffb2cfde",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income",
+          "existing_benefits"
+        ],
+        "named": [
+          "annual_family_income",
+          "existing_benefits",
+          "other_special_conditions"
+        ]
+      },
+      {
+        "profile_id": "P14",
+        "scheme_id": "65530ade5838968fc38bd692",
+        "level": "attribute",
+        "gold": [
+          "age"
+        ],
+        "named": [
+          "age",
+          "education_level"
+        ]
+      },
+      {
+        "profile_id": "P19",
+        "scheme_id": "652bf86d4c46bfe12b1f86c2",
+        "level": "condition_id",
+        "gold": [
+          "652bf86d4c46bfe12b1f86c2-c003"
+        ],
+        "named": [
+          "652bf86d4c46bfe12b1f86c2-c002",
+          "652bf86d4c46bfe12b1f86c2-c003"
+        ]
+      },
+      {
+        "profile_id": "P22",
+        "scheme_id": "62ef5620cc6c45ab9b2ec7d5",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income"
+        ],
+        "named": [
+          "annual_family_income",
+          "other_special_conditions"
+        ]
+      },
+      {
+        "profile_id": "P28",
+        "scheme_id": "628c9f092fdfa1c42123aed8",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income"
+        ],
+        "named": [
+          "annual_family_income",
+          "other_special_conditions"
+        ]
+      },
+      {
+        "profile_id": "P30",
+        "scheme_id": "66f688f07e9b228ef8ba4845",
+        "level": "attribute",
+        "gold": [
+          "state"
+        ],
+        "named": [
+          "social_category",
+          "state"
+        ]
+      },
+      {
+        "profile_id": "P39",
+        "scheme_id": "64e6fd03d9731a73665f5544",
+        "level": "attribute",
+        "gold": [
+          "current_course_level"
+        ],
+        "named": [
+          "current_course_level",
+          "other_special_conditions"
+        ]
+      },
+      {
+        "profile_id": "P41",
+        "scheme_id": "6654238102cfbde3164faa71",
+        "level": "attribute",
+        "gold": [
+          "annual_family_income"
+        ],
+        "named": [
+          "annual_family_income",
+          "current_course_level",
+          "gender"
+        ]
+      }
+    ],
+    "definition": "for correctly decided NOT_ELIGIBLE / CANNOT_TELL rows, the explanation names exactly the gold failed / unknown conditions (by condition id, or by attribute when the gold lists attribute names)"
+  },
+  "decision_split": {
+    "value": null,
+    "end_to_end": {
+      "value": 0.7619,
+      "correct": 32,
+      "n": 42,
+      "share_of_rows": 1.0
+    },
+    "profile_expressible": {
+      "value": 1.0,
+      "correct": 9,
+      "n": 9,
+      "share_of_rows": 0.2143
+    },
+    "profile_has_extra_facts": {
+      "value": 0.697,
+      "correct": 23,
+      "n": 33,
+      "share_of_rows": 0.7857
+    },
+    "rules_verified_correct": {
+      "value": null,
+      "reason": "label every condition of the gold-profile schemes in gold_condition_labels.csv (12 schemes not fully labelled; `python -m eval.prefill_gold --add-profile-schemes` adds their rows)",
+      "n": 0
+    },
+    "rules_with_labelled_error": {
+      "value": null,
+      "reason": "no gold-profile scheme has a condition labelled wrong",
+      "n": 0
+    },
+    "rules_not_labelled": {
+      "value": 0.7619,
+      "correct": 32,
+      "n": 42,
+      "share_of_rows": 1.0
+    },
+    "engine_accuracy": {
+      "value": null,
+      "reason": "no row has both human-verified rules and a fully expressible profile; label every condition of the gold-profile schemes in gold_condition_labels.csv (12 schemes not fully labelled; `python -m eval.prefill_gold --add-profile-schemes` adds their rows)",
+      "n": 0
+    },
+    "schemes_by_rule_verdict": {
+      "unlabelled": 12
+    },
+    "schemes_not_labelled": [
+      "628c9f092fdfa1c42123aed8",
+      "629052870039428bff394905",
+      "6295cbb572acc0e5ffb2cfde",
+      "62ef5620cc6c45ab9b2ec7d5",
+      "64e6fd03d9731a73665f5544",
+      "652bf86d4c46bfe12b1f86c2",
+      "65530ade5838968fc38bd692",
+      "6628b82c9357b85fccfe17f5",
+      "6654238102cfbde3164faa71",
+      "66f688f07e9b228ef8ba4845",
+      "670e3fe4eb7b25fc85ce15c6",
+      "670e464aeb7b25fc85ce1f4f"
+    ],
+    "definition": "subsets are fixed by the gold files before any outcome is seen: profile_expressible = the gold row has no fact outside SchemeSense's profile attributes or vocabulary; rules_verified_correct = every extracted condition of the scheme labelled yes in gold_condition_labels.csv and no missed requirement listed; engine_accuracy = both. A row that fails a subset is never dropped because it was decided wrongly."
+  },
+  "retrieval": {
+    "value": {
+      "en": {
+        "n": 26,
+        "scheme_recall@5": 0.5769,
+        "section_recall@5": 0.3462,
+        "scheme_recall@10": 0.6154,
+        "section_recall@10": 0.3846,
+        "modes": [
+          "hybrid"
+        ]
+      },
+      "hi": {
+        "n": 6,
+        "scheme_recall@5": 0.3333,
+        "section_recall@5": 0.3333,
+        "scheme_recall@10": 0.3333,
+        "section_recall@10": 0.3333,
+        "modes": [
+          "hybrid"
+        ]
+      },
+      "ta": {
+        "n": 6,
+        "scheme_recall@5": 0.8333,
+        "section_recall@5": 0.8333,
+        "scheme_recall@10": 0.8333,
+        "section_recall@10": 0.8333,
+        "modes": [
+          "hybrid"
+        ]
+      }
+    },
+    "definition": "scheme_recall@k: the gold section's scheme is among the top k schemes; section_recall@k: the gold section is among the sections shown for them"
+  },
+  "unsupported_claims": {
+    "ours": {
+      "value": null,
+      "reason": "144 claims exported to claims_to_label.csv; none labelled yet",
+      "exported": 144
+    },
+    "B2": {
+      "value": null,
+      "reason": "no claims from this system",
+      "exported": 0
+    },
+    "B3": {
+      "value": null,
+      "reason": "144 claims exported to claims_to_label.csv; none labelled yet",
+      "exported": 144
+    }
+  },
+  "citation_coverage": {
+    "ours": {
+      "value": null,
+      "reason": "144 claims exported to claims_to_label.csv; none labelled yet",
+      "exported": 144
+    },
+    "B3": {
+      "value": null,
+      "reason": "144 claims exported to claims_to_label.csv; none labelled yet",
+      "exported": 144
+    }
+  },
+  "claims_export": {
+    "exported": 288,
+    "file": "claims_to_label.csv",
+    "labels_read_from": "claims_to_label.csv"
+  },
+  "not_in_source": {
+    "value": 0.0,
+    "correct": 0,
+    "n": 8,
+    "definition": "unanswerable questions answered exactly 'This information is not available in the source.'"
+  },
+  "follow_up": {
+    "synthetic": {
+      "smart": [
+        487.8,
+        455.4,
+        414.4,
+        355.8,
+        315.8,
+        286.6,
+        273.2,
+        269.6,
+        259,
+        250.2,
+        246,
+        243.2,
+        242.8,
+        242,
+        241.6,
+        239.4,
+        238.4,
+        237.8,
+        237.2,
+        235.4,
+        234.8,
+        234.2,
+        233.4,
+        233.4,
+        233,
+        232.8,
+        232.8,
+        232.6,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4
+      ],
+      "fixed": [
+        487.8,
+        438.6,
+        437,
+        431.6,
+        431.6,
+        431.6,
+        431.6,
+        431,
+        431,
+        428,
+        428,
+        427,
+        388.6,
+        380.4,
+        379.4,
+        377.8,
+        377.6,
+        377.2,
+        377.2,
+        376.4,
+        375.8,
+        375.8,
+        375.2,
+        375.2,
+        375.2,
+        375.2,
+        374.8,
+        358.8,
+        334.2,
+        332.8,
+        330.6,
+        326.2,
+        326.2,
+        313,
+        302.8,
+        294.4,
+        294.4,
+        234,
+        233.4,
+        233.4,
+        232.4
+      ],
+      "n_profiles": 5,
+      "profiles": [
+        {
+          "profile": "tn_student_full",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 146,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_student",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 208,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_farmer",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 197,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_grandparent",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 165,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "rj_widow",
+          "state": "Rajasthan",
+          "questions_smart_until_done": 37,
+          "questionnaire_length": 40,
+          "final_unresolved": 446,
+          "smart_final_equals_fixed_final": true
+        }
+      ],
+      "definition": "mean number of POSSIBLY_ELIGIBLE (unresolved) schemes in the profile's state + Central after q questions (index q = 0..N); start profile = state only; an attribute the profile has no value for is skipped and still counts as a question"
+    },
+    "gold": {
+      "smart": [
+        598.48,
+        440.33,
+        432.69,
+        399.45,
+        340.1,
+        297.5,
+        253.36,
+        251.79,
+        223.9,
+        210.07,
+        194.57,
+        187.17,
+        184.98,
+        184.76,
+        184.57,
+        184.57,
+        184.57,
+        184.57,
+        184.57,
+        184.57,
+        184.57,
+        184.52,
+        184.52,
+        184.38,
+        184.38,
+        184.38,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36,
+        184.36
+      ],
+      "fixed": [
+        598.48,
+        536,
+        536,
+        512.83,
+        512.83,
+        512.83,
+        512.83,
+        512.83,
+        512.83,
+        512,
+        512,
+        512,
+        506,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        464.69,
+        444.95,
+        379.71,
+        379.71,
+        379.45,
+        379.45,
+        379.45,
+        349.83,
+        309.74,
+        295.05,
+        295.05,
+        184.5,
+        184.5,
+        184.36,
+        184.36
+      ],
+      "n_profiles": 42,
+      "profiles": [
+        {
+          "profile": "P01",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 139,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P02",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 26,
+          "questionnaire_length": 40,
+          "final_unresolved": 125,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P03",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 137,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P04",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 138,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P05",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 144,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P06",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 142,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P07",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 138,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P08",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 172,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P09",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 27,
+          "questionnaire_length": 40,
+          "final_unresolved": 165,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P10",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 187,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P11",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 185,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P12",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 201,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P13",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 224,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P14",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 197,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P15",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 199,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P16",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 242,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P17",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 204,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P18",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 29,
+          "questionnaire_length": 40,
+          "final_unresolved": 204,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P19",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 224,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P20",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 175,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P21",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 168,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P22",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 184,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P23",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 194,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P24",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 203,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P25",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 185,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P26",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 226,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P27",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 235,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P28",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 257,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P29",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 189,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P30",
+          "state": "Kerala",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 168,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P31",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 27,
+          "questionnaire_length": 40,
+          "final_unresolved": 157,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P32",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 194,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P33",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 209,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P34",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 213,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P35",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 25,
+          "questionnaire_length": 40,
+          "final_unresolved": 154,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P36",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 25,
+          "questionnaire_length": 40,
+          "final_unresolved": 132,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P37",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 172,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P38",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 198,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P39",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 211,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P40",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 184,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P41",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 164,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "P42",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 32,
+          "questionnaire_length": 40,
+          "final_unresolved": 204,
+          "smart_final_equals_fixed_final": true
+        }
+      ],
+      "definition": "mean number of POSSIBLY_ELIGIBLE (unresolved) schemes in the profile's state + Central after q questions (index q = 0..N); start profile = state only; an attribute the profile has no value for is skipped and still counts as a question"
+    },
+    "basis_for_results_json": "gold"
+  },
+  "checklist_merge_checks": {
+    "value": 1.0,
+    "sets_passed": 50,
+    "n_sets": 50,
+    "schemes_per_set": 5,
+    "seed": 20261119,
+    "failures": [],
+    "checks": "no duplicate keys; keys = include_in_checklist rows; required_by = schemes with a row for the key; level = strongest requirement_type across schemes"
+  },
+  "checklist_pr": {
+    "value": {
+      "precision": 0.8272,
+      "recall": 0.9054
+    },
+    "counts": {
+      "matched": 67,
+      "shown": 81,
+      "gold": 74
+    },
+    "schemes": 11,
+    "per_scheme": {
+      "628c9f092fdfa1c42123aed8": {
+        "shown": 9,
+        "gold": 10,
+        "matched": 9,
+        "missed_keys": [
+          "specific:fee_receipt"
+        ],
+        "extra_keys": []
+      },
+      "629052870039428bff394905": {
+        "shown": 8,
+        "gold": 10,
+        "matched": 7,
+        "missed_keys": [
+          "specific:bank_mandate_form",
+          "specific:class_12_certificate",
+          "specific:diploma_certificate"
+        ],
+        "extra_keys": [
+          "specific:iti_certificate"
+        ]
+      },
+      "6295cbb572acc0e5ffb2cfde": {
+        "shown": 6,
+        "gold": 5,
+        "matched": 5,
+        "missed_keys": [],
+        "extra_keys": [
+          "specific:"
+        ]
+      },
+      "64e6fd03d9731a73665f5544": {
+        "shown": 8,
+        "gold": 7,
+        "matched": 6,
+        "missed_keys": [
+          "specific:matric_certificate"
+        ],
+        "extra_keys": [
+          "specific:email_id",
+          "specific:mobile_number"
+        ]
+      },
+      "652bf86d4c46bfe12b1f86c2": {
+        "shown": 10,
+        "gold": 9,
+        "matched": 9,
+        "missed_keys": [],
+        "extra_keys": [
+          "other_as_required_by_authority"
+        ]
+      },
+      "65530ade5838968fc38bd692": {
+        "shown": 10,
+        "gold": 5,
+        "matched": 5,
+        "missed_keys": [],
+        "extra_keys": [
+          "aadhaar_card",
+          "driving_licence",
+          "pan_card",
+          "passport",
+          "voter_id"
+        ]
+      },
+      "6628b82c9357b85fccfe17f5": {
+        "shown": 1,
+        "gold": 1,
+        "matched": 1,
+        "missed_keys": [],
+        "extra_keys": []
+      },
+      "6654238102cfbde3164faa71": {
+        "shown": 4,
+        "gold": 3,
+        "matched": 3,
+        "missed_keys": [],
+        "extra_keys": [
+          "other_as_required_by_authority"
+        ]
+      },
+      "66f688f07e9b228ef8ba4845": {
+        "shown": 6,
+        "gold": 5,
+        "matched": 5,
+        "missed_keys": [],
+        "extra_keys": [
+          "other_as_required_by_authority"
+        ]
+      },
+      "670e3fe4eb7b25fc85ce15c6": {
+        "shown": 7,
+        "gold": 6,
+        "matched": 6,
+        "missed_keys": [],
+        "extra_keys": [
+          "other_as_required_by_authority"
+        ]
+      },
+      "670e464aeb7b25fc85ce1f4f": {
+        "shown": 12,
+        "gold": 13,
+        "matched": 11,
+        "missed_keys": [
+          "specific:admission_order",
+          "specific:entrance_exam_marks"
+        ],
+        "extra_keys": [
+          "specific:note_all_the_enclosed_copies_should_be"
+        ]
+      }
+    },
+    "format": "gold document list (label column holds document names, not correct/incorrect/missed)"
+  }
+}

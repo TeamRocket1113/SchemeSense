@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SchemeSense explains which Indian government schemes you may qualify for, why, and what to prepare." />
+    <meta name="theme-color" content="#1e2a6b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>SchemeSense</title>
+    <script>
+      // Apply the saved or system theme before first paint (no flash).
+      try {
+        var t = localStorage.getItem("ss.theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

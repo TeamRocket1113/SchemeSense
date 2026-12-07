@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-19",
+  "startup_s": 2.27,
+  "embedding_model_ready": true,
+  "llm_provider": "none",
+  "machine": "Linux x86_64, Python 3.11.18",
+  "results": {
+    "evaluate": {
+      "n": 200,
+      "p50_ms": 107.0,
+      "p95_ms": 251.0,
+      "max_ms": 324.5,
+      "target_p95_ms": 300,
+      "meets_target": true,
+      "note": null,
+      "details": [
+        {
+          "case": "tn_student",
+          "n": 40,
+          "p50_ms": 145.8,
+          "p95_ms": 314.0
+        },
+        {
+          "case": "household_farmer",
+          "n": 40,
+          "p50_ms": 93.2,
+          "p95_ms": 229.9
+        },
+        {
+          "case": "widow",
+          "n": 40,
+          "p50_ms": 126.2,
+          "p95_ms": 311.8
+        },
+        {
+          "case": "tn_student_no_income",
+          "n": 40,
+          "p50_ms": 114.8,
+          "p95_ms": 230.7
+        },
+        {
+          "case": "starting_business",
+          "n": 40,
+          "p50_ms": 43.8,
+          "p95_ms": 51.9
+        }
+      ]
+    },
+    "household_evaluate_4": {
+      "n": 20,
+      "p50_ms": 457.1,
+      "p95_ms": 794.1,
+      "max_ms": 817.0,
+      "target_p95_ms": 1000,
+      "meets_target": true,
+      "note": null,
+      "details": [
+        {
+          "case": "4 members, UP",
+          "n": 20,
+          "p50_ms": 457.1,
+          "p95_ms": 794.1
+        }
+      ]
+    },
+    "explain": {
+      "n": 80,
+      "p50_ms": 4.5,
+      "p95_ms": 7.6,
+      "max_ms": 8.6,
+      "target_p95_ms": null,
+      "meets_target": null,
+      "note": null,
+      "details": [
+        {
+          "case": "62f086cf0d19ad9bf55aaf8a / tn_student",
+          "n": 40,
+          "p50_ms": 3.8,
+          "p95_ms": 4.7
+        },
+        {
+          "case": "62ac1088144a74bd6d761ad7 / household_farmer",
+          "n": 40,
+          "p50_ms": 6.2,
+          "p95_ms": 7.9
+        }
+      ]
+    },
+    "what_if": {
+      "n": 120,
+      "p50_ms": 48.5,
+      "p95_ms": 187.8,
+      "max_ms": 197.8,
+      "target_p95_ms": null,
+      "meets_target": null,
+      "note": null,
+      "details": [
+        {
+          "case": "tn_student_high_income ['annual_family_income']",
+          "n": 40,
+          "p50_ms": 48.4,
+          "p95_ms": 181.4
+        },
+        {
+          "case": "tn_student ['education_level', 'marks_percentage']",
+          "n": 40,
+          "p50_ms": 38.2,
+          "p95_ms": 140.5
+        },
+        {
+          "case": "widow ['age']",
+          "n": 40,
+          "p50_ms": 52.3,
+          "p95_ms": 195.1
+        }
+      ]
+    },
+    "what_if_suggestions": {
+      "n": 60,
+      "p50_ms": 209.7,
+      "p95_ms": 318.8,
+      "max_ms": 397.9,
+      "target_p95_ms": null,
+      "meets_target": null,
+      "note": "docs/PLAN.md P11 aims for p95 < 1.5 s (re-runs the engine per candidate).",
+      "details": [
+        {
+          "case": "tn_student_high_income",
+          "n": 20,
+          "p50_ms": 243.6,
+          "p95_ms": 318.8
+        },
+        {
+          "case": "household_farmer",
+          "n": 20,
+          "p50_ms": 165.8,
+          "p95_ms": 282.2
+        },
+        {
+          "case": "widow",
+          "n": 20,
+          "p50_ms": 203.0,
+          "p95_ms": 325.2
+        }
+      ]
+    },
+    "follow_up": {
+      "n": 120,
+      "p50_ms": 26.2,
+      "p95_ms": 122.5,
+      "max_ms": 188.2,
+      "target_p95_ms": null,
+      "meets_target": null,
+      "note": null,
+      "details": [
+        {
+          "case": "tn_student",
+          "n": 40,
+          "p50_ms": 31.1,
+          "p95_ms": 180.8
+        },
+        {
+          "case": "starting_college",
+          "n": 40,
+          "p50_ms": 22.7,
+          "p95_ms": 114.5
+        },
+        {
+          "case": "farming",
+          "n": 40,
+          "p50_ms": 26.9,
+          "p95_ms": 119.7
+        }
+      ]
+    },
+    "search": {
+      "n": 60,
+      "p50_ms": 154.1,
+      "p95_ms": 499.1,
+      "max_ms": 587.8,
+      "target_p95_ms": 500,
+      "meets_target": true,
+      "note": null,
+      "details": [
+        {
+          "case": "30 queries x2, mode=hybrid",
+          "n": 60,
+          "p50_ms": 154.1,
+          "p95_ms": 499.1
+        }
+      ]
+    },
+    "graph_unlocks": {
+      "n": 120,
+      "p50_ms": 43.7,
+      "p95_ms": 167.9,
+      "max_ms": 214.7,
+      "target_p95_ms": null,
+      "meets_target": null,
+      "note": null,
+      "details": [
+        {
+          "case": "profile basis: tn_student",
+          "n": 40,
+          "p50_ms": 46.6,
+          "p95_ms": 156.3
+        },
+        {
+          "case": "profile basis: household_farmer",
+          "n": 40,
+          "p50_ms": 53.2,
+          "p95_ms": 175.0
+        },
+        {
+          "case": "5 scheme_ids",
+          "n": 40,
+          "p50_ms": 3.4,
+          "p95_ms": 3.9
+        }
+      ]
+    },
+    "chat_first_token": {
+      "n": 25,
+      "p50_ms": 30.4,
+      "p95_ms": 150.6,
+      "max_ms": 160.5,
+      "target_p95_ms": 3000,
+      "meets_target": true,
+      "note": "CLAUDE.md target applies when an LLM is configured.",
+      "details": [
+        {
+          "case": "5 questions over HTTP to http://localhost:8000, LLM_PROVIDER=none",
+          "n": 25,
+          "p50_ms": 30.4,
+          "p95_ms": 150.6
+        }
+      ],
+      "final_event_p95_ms": 154.3
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "computed": "2026-11-19T18:12:50",
+  "run": "20261119_181235",
+  "environment_at_metrics": {
+    "python": "3.11.18",
+    "platform": "Linux x86_64",
+    "packages": {
+      "fastapi": "0.115.6",
+      "sqlalchemy": "2.0.36",
+      "pydantic": "2.10.3",
+      "orjson": "3.10.12",
+      "torch": "2.5.1+cpu",
+      "sentence-transformers": "3.3.1",
+      "transformers": "4.46.3",
+      "networkx": "3.4.2",
+      "httpx": "0.28.1"
+    },
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "embedding_dim": 768,
+    "llm_provider_setting": "none",
+    "llm_model_setting": null,
+    "seed": 20261119
+  },
+  "extraction": {
+    "value": null,
+    "reason": "no scheme has every condition labelled in gold_is_correct_yes_no (0 started, 60 pre-filled)",
+    "invalid_labels": []
+  },
+  "decision_accuracy": {
+    "ours": {
+      "value": null,
+      "reason": "no gold profiles were run (gold_profiles.csv empty when eval.run_systems ran)"
+    },
+    "B1": {
+      "value": null,
+      "reason": "no gold profiles were run (gold_profiles.csv empty when eval.run_systems ran)"
+    },
+    "B2": {
+      "value": null,
+      "reason": "no gold profiles were run (gold_profiles.csv empty when eval.run_systems ran)"
+    },
+    "B3": {
+      "value": null,
+      "reason": "no gold profiles were run (gold_profiles.csv empty when eval.run_systems ran)"
+    }
+  },
+  "explanation_faithfulness": {
+    "value": null,
+    "reason": "no gold profiles were run (gold_profiles.csv empty when eval.run_systems ran)"
+  },
+  "retrieval": {
+    "value": null,
+    "reason": "no gold question with gold_section_id was run"
+  },
+  "unsupported_claims": {
+    "ours": {
+      "value": null,
+      "reason": "no chat answers with claims in this run (gold_questions.csv empty, or every answer was 'not in the source')"
+    },
+    "B2": {
+      "value": null,
+      "reason": "no chat answers with claims in this run (gold_questions.csv empty, or every answer was 'not in the source')"
+    },
+    "B3": {
+      "value": null,
+      "reason": "no chat answers with claims in this run (gold_questions.csv empty, or every answer was 'not in the source')"
+    }
+  },
+  "citation_coverage": {
+    "ours": {
+      "value": null,
+      "reason": "no chat answers with claims in this run (gold_questions.csv empty, or every answer was 'not in the source')"
+    },
+    "B3": {
+      "value": null,
+      "reason": "no chat answers with claims in this run (gold_questions.csv empty, or every answer was 'not in the source')"
+    }
+  },
+  "claims_export": {
+    "exported": 0
+  },
+  "not_in_source": {
+    "value": null,
+    "reason": "no gold question marked answerable = no was run"
+  },
+  "follow_up": {
+    "synthetic": {
+      "smart": [
+        487.8,
+        455.4,
+        414.4,
+        355.8,
+        315.8,
+        286.6,
+        273.2,
+        269.6,
+        259,
+        250.2,
+        246,
+        243.2,
+        242.8,
+        242,
+        241.6,
+        239.4,
+        238.4,
+        237.8,
+        237.2,
+        235.4,
+        234.8,
+        234.2,
+        233.4,
+        233.4,
+        233,
+        232.8,
+        232.8,
+        232.6,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4,
+        232.4
+      ],
+      "fixed": [
+        487.8,
+        438.6,
+        437,
+        431.6,
+        431.6,
+        431.6,
+        431.6,
+        431,
+        431,
+        428,
+        428,
+        427,
+        388.6,
+        380.4,
+        379.4,
+        377.8,
+        377.6,
+        377.2,
+        377.2,
+        376.4,
+        375.8,
+        375.8,
+        375.2,
+        375.2,
+        375.2,
+        375.2,
+        374.8,
+        358.8,
+        334.2,
+        332.8,
+        330.6,
+        326.2,
+        326.2,
+        313,
+        302.8,
+        294.4,
+        294.4,
+        234,
+        233.4,
+        233.4,
+        232.4
+      ],
+      "n_profiles": 5,
+      "profiles": [
+        {
+          "profile": "tn_student_full",
+          "state": "Tamil Nadu",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 146,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_student",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 30,
+          "questionnaire_length": 40,
+          "final_unresolved": 208,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_farmer",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 31,
+          "questionnaire_length": 40,
+          "final_unresolved": 197,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "up_grandparent",
+          "state": "Uttar Pradesh",
+          "questions_smart_until_done": 28,
+          "questionnaire_length": 40,
+          "final_unresolved": 165,
+          "smart_final_equals_fixed_final": true
+        },
+        {
+          "profile": "rj_widow",
+          "state": "Rajasthan",
+          "questions_smart_until_done": 37,
+          "questionnaire_length": 40,
+          "final_unresolved": 446,
+          "smart_final_equals_fixed_final": true
+        }
+      ],
+      "definition": "mean number of POSSIBLY_ELIGIBLE (unresolved) schemes in the profile's state + Central after q questions (index q = 0..N); start profile = state only; an attribute the profile has no value for is skipped and still counts as a question"
+    },
+    "gold": {
+      "value": null,
+      "reason": "no gold profile with a state"
+    },
+    "basis_for_results_json": "synthetic"
+  },
+  "checklist_merge_checks": {
+    "value": 1.0,
+    "sets_passed": 50,
+    "n_sets": 50,
+    "schemes_per_set": 5,
+    "seed": 20261119,
+    "failures": [],
+    "checks": "no duplicate keys; keys = include_in_checklist rows; required_by = schemes with a row for the key; level = strongest requirement_type across schemes"
+  },
+  "checklist_pr": {
+    "value": null,
+    "reason": "gold_checklists.csv has no rows"
+  },
+  "latency": {
+    "evaluate_profile": {
+      "p50": 151.9,
+      "p95": 328.2,
+      "n": 200,
+      "warmup": 20
+    },
+    "explain_scheme": {
+      "p50": 7.1,
+      "p95": 9.3,
+      "n": 200,
+      "warmup": 20
+    },
+    "what_if": {
+      "p50": 51.1,
+      "p95": 202.4,
+      "n": 200,
+      "warmup": 20
+    },
+    "hybrid_search": {
+      "p50": 150.5,
+      "p95": 435.5,
+      "n": 200,
+      "warmup": 20,
+      "modes": [
+        "hybrid"
+      ]
+    },
+    "chat_first_token": {
+      "p50": 36.3,
+      "p95": 252.6,
+      "n": 200,
+      "warmup": 20,
+      "note": "HTTP stream to http://localhost:8000"
+    }
+  }
+}

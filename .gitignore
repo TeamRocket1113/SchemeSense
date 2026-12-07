@@ -1,0 +1,32 @@
+# data (read-only input, not committed)
+SchemeSense_app_data/data/
+SchemeSense_app_data/reference/__pycache__/
+
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# node / frontend
+node_modules/
+dist/
+playwright-report/
+test-results/
+lighthouse-report/
+
+# model caches
+hf_cache/
+.cache/
+
+# local working notes (not part of the repository)
+CLAUDE.md
+BUILD_PROMPT.md
+.claude/
+
+# build info
+*.tsbuildinfo

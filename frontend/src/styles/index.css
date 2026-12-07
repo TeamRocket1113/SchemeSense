@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (RGB triplets). Contrast checked for WCAG AA on bg and surface. */
+:root {
+  --bg: 246 247 251;
+  --surface: 255 255 255;
+  --raised: 238 241 250;
+  --ink: 20 26 51;
+  --muted: 74 82 116;
+  --line: 214 219 236;
+  --brand: 42 58 143;
+  --brand-strong: 30 42 107;
+  --teal: 15 118 110;
+  --marigold: 242 163 58;
+  --marigold-ink: 138 75 0;
+  --pass: 21 112 61;
+  --fail: 180 35 24;
+  --unknown: 138 90 0;
+  --on-brand: 255 255 255;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: 11 15 33;
+  --surface: 20 26 51;
+  --raised: 30 38 72;
+  --ink: 238 240 250;
+  --muted: 170 177 209;
+  --line: 52 61 102;
+  --brand: 159 176 255;
+  --brand-strong: 199 210 255;
+  --teal: 94 234 212;
+  --marigold: 246 181 90;
+  --marigold-ink: 246 181 90;
+  --pass: 74 222 128;
+  --fail: 252 165 165;
+  --unknown: 252 211 77;
+  --on-brand: 11 15 33;
+  color-scheme: dark;
+}
+
+@layer base {
+  /* Keep focused or scrolled-to elements clear of the sticky header. */
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(60rem 30rem at 85% -10%, rgb(var(--teal) / 0.10), transparent 60%),
+      radial-gradient(50rem 30rem at -10% 0%, rgb(var(--brand) / 0.10), transparent 60%);
+    background-attachment: fixed;
+  }
+  h1, h2, h3 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 3px solid rgb(var(--marigold)); outline-offset: 2px; border-radius: 6px; }
+  a { @apply text-brand underline-offset-2; }
+  a:hover { @apply underline; }
+}
+
+@layer components {
+  .glass {
+    @apply bg-surface/80 border border-line/70 shadow-glass rounded-2xl;
+    backdrop-filter: blur(14px) saturate(1.2);
+    -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  }
+  .card { @apply bg-surface border border-line rounded-2xl; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold
+      transition-colors disabled:opacity-50 disabled:cursor-not-allowed no-underline;
+    min-height: 44px;
+  }
+  .btn:hover { text-decoration: none; }
+  .btn-primary { @apply btn bg-brand text-on-brand hover:bg-brand-strong; }
+  .btn-accent { @apply btn bg-marigold text-[#2a1600] hover:brightness-95; }
+  .btn-ghost { @apply btn border border-line bg-surface text-ink hover:bg-raised; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; min-height: 36px; }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-line bg-raised px-2.5 py-0.5 text-xs font-medium text-ink;
+  }
+  .label { @apply block text-sm font-semibold text-ink mb-1; }
+  .hint { @apply text-xs text-muted; }
+  .input {
+    @apply w-full rounded-xl border border-line bg-surface px-3 py-2.5 text-ink placeholder:text-muted/80
+      focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30;
+    min-height: 44px;
+  }
+  .section-title { @apply font-display text-xl font-semibold sm:text-2xl; }
+  .skeleton { @apply rounded-lg bg-raised; animation: pulse 1.6s ease-in-out infinite; }
+}
+
+@keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .55 } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  body { background: white !important; color: black; }
+  .no-print { display: none !important; }
+  .glass, .card { box-shadow: none !important; backdrop-filter: none !important; border-color: #ccc !important; }
+}

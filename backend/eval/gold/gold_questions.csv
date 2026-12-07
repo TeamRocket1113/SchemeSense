@@ -1,0 +1,47 @@
+question_id,language,question,scheme_id,gold_section_id,answerable,reviewer
+Q01,en,How much money does the Rural Girls' Incentive Scheme give a girl studying in Class 6?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-bene-01,true,DRAFT-unverified
+Q02,en,Can a girl living in Chennai district apply for the Rural Girls' Incentive Scheme?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-elig-01,true,DRAFT-unverified
+Q03,en,What is the parental income limit for the Rural Girls' Incentive Scheme?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-elig-01,true,DRAFT-unverified
+Q04,en,Which documents do I need for the Rural Girls' Incentive Scheme?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-docu-01,true,DRAFT-unverified
+Q05,en,How much do hostellers get per month under the Pre-Matric Scholarship for ST students?,6295cbb572acc0e5ffb2cfde,6295cbb572acc0e5ffb2cfde-bene-01,true,DRAFT-unverified
+Q06,en,Which classes are covered by the Pre-Matric Scholarship for ST students?,6295cbb572acc0e5ffb2cfde,6295cbb572acc0e5ffb2cfde-elig-01,true,DRAFT-unverified
+Q07,en,What is the age limit for the National Scholarship for Postgraduate Studies?,65530ade5838968fc38bd692,65530ade5838968fc38bd692-elig-01,true,DRAFT-unverified
+Q08,en,How much is the National Scholarship for Postgraduate Studies per month?,65530ade5838968fc38bd692,65530ade5838968fc38bd692-bene-01,true,DRAFT-unverified
+Q09,en,How do I register on the National Scholarship Portal for the PG scholarship?,65530ade5838968fc38bd692,65530ade5838968fc38bd692-appl-01,true,DRAFT-unverified
+Q10,en,What is the monthly amount of the PG scholarship for GATE/GPAT qualified students?,652bf86d4c46bfe12b1f86c2,652bf86d4c46bfe12b1f86c2-bene-01,true,DRAFT-unverified
+Q11,en,Can I take a paid job while receiving the GATE/GPAT PG scholarship?,652bf86d4c46bfe12b1f86c2,652bf86d4c46bfe12b1f86c2-bene-02,true,DRAFT-unverified
+Q12,en,Which courses are covered by the GATE/GPAT PG scholarship?,652bf86d4c46bfe12b1f86c2,652bf86d4c46bfe12b1f86c2-elig-01,true,DRAFT-unverified
+Q13,en,What minimum disability percentage is required for the Saksham scholarship?,62ef5620cc6c45ab9b2ec7d5,62ef5620cc6c45ab9b2ec7d5-elig-01,true,DRAFT-unverified
+Q14,en,How much does the Saksham scholarship pay per year?,62ef5620cc6c45ab9b2ec7d5,62ef5620cc6c45ab9b2ec7d5-bene-01,true,DRAFT-unverified
+Q15,en,Can a lateral entry student apply for the Pragati scholarship?,629052870039428bff394905,629052870039428bff394905-elig-01,true,DRAFT-unverified
+Q16,en,What documents are needed for the Pragati scholarship?,629052870039428bff394905,629052870039428bff394905-docu-01,true,DRAFT-unverified
+Q17,en,Does the Top Class Education scholarship for students with disabilities give a laptop?,628c9f092fdfa1c42123aed8,628c9f092fdfa1c42123aed8-bene-02,true,DRAFT-unverified
+Q18,en,What is the parent income limit for the Top Class scholarship for students with disabilities?,628c9f092fdfa1c42123aed8,628c9f092fdfa1c42123aed8-elig-01,true,DRAFT-unverified
+Q19,en,How much does the Adi Dravidar/Tribal Plus One admission scheme cover per year?,66f688f07e9b228ef8ba4845,66f688f07e9b228ef8ba4845-bene-01,true,DRAFT-unverified
+Q20,en,Where can I get the application form for the Adi Dravidar/Tribal Plus One scheme?,66f688f07e9b228ef8ba4845,66f688f07e9b228ef8ba4845-appl-01,true,DRAFT-unverified
+Q21,en,Which institutions are covered by the Tamil Nadu scheme for students in Central Government institutions?,670e464aeb7b25fc85ce1f4f,670e464aeb7b25fc85ce1f4f-elig-01,true,DRAFT-unverified
+Q22,en,What is the maximum assistance under the Tamil Nadu scheme for students in IIT/NIT/Central Universities?,670e464aeb7b25fc85ce1f4f,670e464aeb7b25fc85ce1f4f-bene-01,true,DRAFT-unverified
+Q23,en,How much scholarship does a differently abled student in Class 7 get in Tamil Nadu?,6628b82c9357b85fccfe17f5,6628b82c9357b85fccfe17f5-bene-01,true,DRAFT-unverified
+Q24,en,Where do I apply for the Tamil Nadu scholarship for differently abled students in Classes 1 to 8?,6628b82c9357b85fccfe17f5,6628b82c9357b85fccfe17f5-appl-01,true,DRAFT-unverified
+Q25,en,What is the monthly fellowship for a Senior Research Fellow under the National Fellowship for Students with Disabilities?,64e6fd03d9731a73665f5544,64e6fd03d9731a73665f5544-bene-01,true,DRAFT-unverified
+Q26,en,What is the value of free note books given to a child of a poor widow in 11th standard?,6654238102cfbde3164faa71,6654238102cfbde3164faa71-bene-01,true,DRAFT-unverified
+Q27,en,What is the last date to apply for the Rural Girls' Incentive Scheme this year?,670e3fe4eb7b25fc85ce15c6,,false,DRAFT-unverified
+Q28,en,Is the Saksham scholarship amount taxable?,62ef5620cc6c45ab9b2ec7d5,,false,DRAFT-unverified
+Q29,en,Does the National Fellowship for Students with Disabilities cover PhD programmes abroad?,64e6fd03d9731a73665f5544,,false,DRAFT-unverified
+Q30,en,How many students received the Top Class scholarship for students with disabilities last year?,628c9f092fdfa1c42123aed8,,false,DRAFT-unverified
+Q31,en,Can the Pragati scholarship be transferred to a sibling?,629052870039428bff394905,,false,DRAFT-unverified
+Q32,en,What is the success rate of applications for the Pre-Matric Scholarship for ST students?,6295cbb572acc0e5ffb2cfde,,false,DRAFT-unverified
+Q33,hi,कक्षा 6 में पढ़ने वाली लड़की को ग्रामीण बालिका प्रोत्साहन योजना में कितनी राशि मिलती है?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-bene-01,true,DRAFT-unverified
+Q34,hi,अनुसूचित जनजाति के छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति में छात्रावास में रहने वाले छात्रों को हर महीने कितना मिलता है?,6295cbb572acc0e5ffb2cfde,6295cbb572acc0e5ffb2cfde-bene-01,true,DRAFT-unverified
+Q35,hi,स्नातकोत्तर अध्ययन के लिए राष्ट्रीय छात्रवृत्ति में हर महीने कितनी राशि मिलती है?,65530ade5838968fc38bd692,65530ade5838968fc38bd692-bene-01,true,DRAFT-unverified
+Q36,hi,सक्षम छात्रवृत्ति के लिए कम से कम कितने प्रतिशत दिव्यांगता आवश्यक है?,62ef5620cc6c45ab9b2ec7d5,62ef5620cc6c45ab9b2ec7d5-elig-01,true,DRAFT-unverified
+Q37,hi,तमिलनाडु में कक्षा 7 में पढ़ने वाले दिव्यांग छात्र को कितनी छात्रवृत्ति मिलती है?,6628b82c9357b85fccfe17f5,6628b82c9357b85fccfe17f5-bene-01,true,DRAFT-unverified
+Q38,hi,गरीब विधवा के बच्चे को 11वीं कक्षा के लिए कितनी कीमत की नोटबुक मुफ्त मिलती हैं?,6654238102cfbde3164faa71,6654238102cfbde3164faa71-bene-01,true,DRAFT-unverified
+Q39,hi,क्या सक्षम छात्रवृत्ति की राशि पर आयकर लगता है?,62ef5620cc6c45ab9b2ec7d5,,false,DRAFT-unverified
+Q40,ta,கிராமப்புற பெண் குழந்தைகள் ஊக்கத்தொகை திட்டத்தில் 6ஆம் வகுப்பு மாணவிக்கு எவ்வளவு தொகை கிடைக்கும்?,670e3fe4eb7b25fc85ce15c6,670e3fe4eb7b25fc85ce15c6-bene-01,true,DRAFT-unverified
+Q41,ta,பழங்குடியின மாணவர்களுக்கான மெட்ரிக் முந்தைய கல்வி உதவித்தொகையில் விடுதியில் தங்கும் மாணவர்களுக்கு மாதம் எவ்வளவு கிடைக்கும்?,6295cbb572acc0e5ffb2cfde,6295cbb572acc0e5ffb2cfde-bene-01,true,DRAFT-unverified
+Q42,ta,முதுநிலை படிப்புக்கான தேசிய கல்வி உதவித்தொகை மாதம் எவ்வளவு?,65530ade5838968fc38bd692,65530ade5838968fc38bd692-bene-01,true,DRAFT-unverified
+Q43,ta,சக்ஷம் கல்வி உதவித்தொகைக்கு குறைந்தபட்சம் எத்தனை சதவீத மாற்றுத்திறன் தேவை?,62ef5620cc6c45ab9b2ec7d5,62ef5620cc6c45ab9b2ec7d5-elig-01,true,DRAFT-unverified
+Q44,ta,தமிழ்நாட்டில் 7ஆம் வகுப்பு படிக்கும் மாற்றுத்திறனாளி மாணவருக்கு எவ்வளவு கல்வி உதவித்தொகை கிடைக்கும்?,6628b82c9357b85fccfe17f5,6628b82c9357b85fccfe17f5-bene-01,true,DRAFT-unverified
+Q45,ta,ஏழை விதவையின் குழந்தைக்கு 11ஆம் வகுப்புக்கு எவ்வளவு மதிப்புள்ள நோட்டுப் புத்தகங்கள் இலவசமாக வழங்கப்படும்?,6654238102cfbde3164faa71,6654238102cfbde3164faa71-bene-01,true,DRAFT-unverified
+Q46,ta,சக்ஷம் கல்வி உதவித்தொகைக்கு வருமான வரி உண்டா?,62ef5620cc6c45ab9b2ec7d5,,false,DRAFT-unverified

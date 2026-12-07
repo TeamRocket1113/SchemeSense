@@ -1,0 +1,84 @@
+{
+  "created": "2026-11-20T05:25:38",
+  "run_dir": "20261120_052538",
+  "gold_dir": "/app/eval/gold",
+  "fake_llm": false,
+  "gold_files": {
+    "gold_condition_labels.csv": "21701fcc253d00815f4f1193f5129c6c4619a912532ad9e32e0e011b4835dcb0",
+    "gold_profiles.csv": "9769a1d6ec694a603389d8e709b438ab7bbea4dba2f6df4c5a804e96ad159ff8",
+    "gold_questions.csv": "1f23a5d68f7a90d901d459e8802215b3ae776da411ed00692308b005e64eae4c",
+    "gold_checklists.csv": "d9e623978811e6391e519949e5bdec2b6c49cfbdb370f13c356c1bc8a9cb6428"
+  },
+  "gold_counts": {
+    "profiles": 42,
+    "profile_scheme_rows": 42,
+    "questions": 46
+  },
+  "gold_problems": [],
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Linux x86_64",
+    "packages": {
+      "fastapi": "0.115.6",
+      "sqlalchemy": "2.0.36",
+      "pydantic": "2.10.3",
+      "orjson": "3.10.12",
+      "torch": "2.5.1+cpu",
+      "sentence-transformers": "3.3.1",
+      "transformers": "4.46.3",
+      "networkx": "3.4.2",
+      "httpx": "0.28.1"
+    },
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "embedding_dim": 768,
+    "llm_provider_setting": "gemini",
+    "llm_model_setting": "gemini-3.1-flash-lite",
+    "seed": 20261119,
+    "query_embedding": {
+      "state": "ready",
+      "model": "intfloat/multilingual-e5-base",
+      "model_version": "d128750597153bb5987e10b1c3493a34e5a4502a"
+    },
+    "app_llm": {
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "available": true
+    }
+  },
+  "baseline_llm": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "reason_unavailable": null
+  },
+  "systems": {
+    "ours": {
+      "run": true
+    },
+    "B1": {
+      "run": true
+    },
+    "B2": {
+      "run": true,
+      "reason": null
+    },
+    "B3": {
+      "run": true,
+      "reason": null
+    }
+  },
+  "definitions": {
+    "B1": "ELIGIBLE iff scheme is in the profile's state or Central and is for individuals",
+    "inputs": "ours, B1 and B3 receive the structured profile attributes only; B2 also receives the gold row's other facts (keys that are not profile attributes, and values outside the data vocabulary) as free text",
+    "B2_decision_system_prompt": "You decide whether an applicant is eligible for an Indian government scheme, using only the scheme's eligibility text and the applicant profile given. A field missing from the profile is unknown. Reply with exactly one label: ELIGIBLE / NOT_ELIGIBLE / CANNOT_TELL. Use CANNOT_TELL when the profile lacks information the text requires.",
+    "B2_qa_system_prompt": "Answer the user's question about Indian government schemes in a few sentences. Do not include links.",
+    "B2_temperature": 0,
+    "B3": "chat pipeline with app.chat.guard.Guard replaced by an accept-all checker",
+    "ours_decision_mapping": {
+      "ELIGIBLE": "ELIGIBLE",
+      "LIKELY_ELIGIBLE_VERIFICATION_REQUIRED": "ELIGIBLE",
+      "POSSIBLY_ELIGIBLE": "CANNOT_TELL",
+      "NOT_ELIGIBLE": "NOT_ELIGIBLE",
+      "NOT_APPLICABLE": "NOT_ELIGIBLE"
+    }
+  }
+}

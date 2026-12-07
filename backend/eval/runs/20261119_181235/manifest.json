@@ -1,0 +1,83 @@
+{
+  "created": "2026-11-19T18:12:35",
+  "run_dir": "20261119_181235",
+  "gold_dir": "/app/eval/gold",
+  "fake_llm": false,
+  "gold_files": {
+    "gold_condition_labels.csv": "21701fcc253d00815f4f1193f5129c6c4619a912532ad9e32e0e011b4835dcb0",
+    "gold_profiles.csv": "350c320e2fdffd64d7844d10f5c65057275867b312cbbb948262b406631741f1",
+    "gold_questions.csv": "9d615390e9fbb7a8d2daf5941e3450815a7428b05a1dcb8b3674806585384b7f",
+    "gold_checklists.csv": "7eb53510be9e221e4c24d586be303f9cce45c67fd5cbe3dd8a4cc299c33357e8"
+  },
+  "gold_counts": {
+    "profiles": 0,
+    "profile_scheme_rows": 0,
+    "questions": 0
+  },
+  "gold_problems": [],
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Linux x86_64",
+    "packages": {
+      "fastapi": "0.115.6",
+      "sqlalchemy": "2.0.36",
+      "pydantic": "2.10.3",
+      "orjson": "3.10.12",
+      "torch": "2.5.1+cpu",
+      "sentence-transformers": "3.3.1",
+      "transformers": "4.46.3",
+      "networkx": "3.4.2",
+      "httpx": "0.28.1"
+    },
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "embedding_dim": 768,
+    "llm_provider_setting": "none",
+    "llm_model_setting": null,
+    "seed": 20261119,
+    "query_embedding": {
+      "state": "ready",
+      "model": "intfloat/multilingual-e5-base",
+      "model_version": "d128750597153bb5987e10b1c3493a34e5a4502a"
+    },
+    "app_llm": {
+      "provider": "none",
+      "model": null,
+      "available": false
+    }
+  },
+  "baseline_llm": {
+    "provider": "none",
+    "model": null,
+    "reason_unavailable": "LLM_PROVIDER is none (no key configured)"
+  },
+  "systems": {
+    "ours": {
+      "run": false
+    },
+    "B1": {
+      "run": false
+    },
+    "B2": {
+      "run": false,
+      "reason": "not run: LLM_PROVIDER is none (no key configured)"
+    },
+    "B3": {
+      "run": false,
+      "reason": "not run: LLM_PROVIDER is none (no key configured) (without an LLM the chat shows only verbatim excerpts, so disabling the checker changes nothing)"
+    }
+  },
+  "definitions": {
+    "B1": "ELIGIBLE iff scheme is in the profile's state or Central and is for individuals",
+    "B2_decision_system_prompt": "You decide whether an applicant is eligible for an Indian government scheme, using only the scheme's eligibility text and the applicant profile given. A field missing from the profile is unknown. Reply with exactly one label: ELIGIBLE / NOT_ELIGIBLE / CANNOT_TELL. Use CANNOT_TELL when the profile lacks information the text requires.",
+    "B2_qa_system_prompt": "Answer the user's question about Indian government schemes in a few sentences. Do not include links.",
+    "B2_temperature": 0,
+    "B3": "chat pipeline with app.chat.guard.Guard replaced by an accept-all checker",
+    "ours_decision_mapping": {
+      "ELIGIBLE": "ELIGIBLE",
+      "LIKELY_ELIGIBLE_VERIFICATION_REQUIRED": "ELIGIBLE",
+      "POSSIBLY_ELIGIBLE": "CANNOT_TELL",
+      "NOT_ELIGIBLE": "NOT_ELIGIBLE",
+      "NOT_APPLICABLE": "NOT_ELIGIBLE"
+    }
+  }
+}
